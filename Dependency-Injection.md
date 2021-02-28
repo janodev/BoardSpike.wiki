@@ -56,7 +56,7 @@ Examples of containers: [Resolver](https://github.com/hmlongco/Resolver), [quick
 
 One way: default and test factory.
 
-![BasketFactory](https://github.com/janodev/BoardSpike/raw/master/Wiki/BasketFactory.png)
+![BasketFactory](https://github.com/janodev/BoardSpike/raw/main/Wiki/BasketFactory.png)
 
 Another way: “assembler” style.
 
@@ -64,7 +64,7 @@ Another way: “assembler” style.
 2. Create two PotatoAssembler subclasses: AppAssembler and TestAssembler.
 3. Extend PotatoAssembler `where Self: TestAssembler` with a resolve() method that returns a test implementation.
 
-![SuperHeroAssembler](https://github.com/janodev/BoardSpike/raw/master/Wiki/SuperHeroAssembler.png)
+![SuperHeroAssembler](https://github.com/janodev/BoardSpike/raw/main/Wiki/SuperHeroAssembler.png)
 
 ## Global object
 
@@ -99,7 +99,7 @@ Cons
 ## Protocol composition
 
 * Each constructor has a dependencies initializer, and possibly other parameters.
-* Changing dependencies requires only tweaking the typealias.
+* Changing dependencies requires only tweaking the type alias.
 * We can extend the protocol for app or testing with a default value, and also pass an arbitrary object.
 
 Example
