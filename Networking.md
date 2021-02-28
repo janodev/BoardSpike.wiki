@@ -1,6 +1,6 @@
 A generic API Client explained in [iOS Networking](https://github.com/janodev/BoardSpike/Wiki/iOS%20Networking).
 
-![ApiClient](https://github.com/janodev/BoardSpike/raw/master/Wiki/apiclient.png)
+![ApiClient](https://github.com/janodev/BoardSpike/raw/main/Wiki/apiclient.png)
 
 Alternatives for a different design
 ```swift
