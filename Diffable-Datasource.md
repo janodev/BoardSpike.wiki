@@ -1,8 +1,8 @@
 # Pre iOS 13
 
-In iOS there are two UI views to display lists of items: UITableView and UICollectionView. They both have a dataSource property that reads model objects and creates cells to display them.
+In iOS there are two UI views to display lists of items: UITableView and UICollectionView. They both have a `dataSource` property that reads model objects and creates cells to display them.
 
-![Data Sources before iOS 13](https://github.com/janodev/BoardSpike/raw/master/Wiki/Datasources-pre13.png)
+![Data Sources before iOS 13](https://github.com/janodev/BoardSpike/raw/main/Wiki/Datasources-pre13.png)
 
 However, these data sources don’t manage data, and don’t synchronize the UI with data changes. There are two ways of updating the view when the model changes:
 
@@ -12,7 +12,7 @@ However, these data sources don’t manage data, and don’t synchronize the UI 
 **To animate the changes**
 
 - Change the data on the model
-- Change the rows using the dataSource API (see “Inserting, Deleting, and Moving Rows and Sections” in [UITableView](https://developer.apple.com/documentation/uikit/uitableview))
+- Change the rows using the data source API (see “Inserting, Deleting, and Moving Rows and Sections” in [UITableView](https://developer.apple.com/documentation/uikit/uitableview))
 - Wrap everything in [performBatchUpdates](https://developer.apple.com/documentation/uikit/uitableview/2887515-performbatchupdates).
 
 **Problems with this approach**
@@ -45,9 +45,9 @@ iOS 13 introduced data sources with automatic diffing in the session [Advances i
 
 Data sources are implemented as Snapshot objects.
 
-- **Snapshots** are the source of truth for an UI state.
+- **Snapshots** is the source of truth for a UI state.
 - Sections and items have unique identifiers, provided by Hashable.
-- Snapshots doesn’t expose IndexPath objects. It uses ItemIdentifierType and SectionIdentifierType.
+- Snapshots don’t expose IndexPath objects. It uses ItemIdentifierType and SectionIdentifierType.
 
 **To update with snapshots**
 
@@ -106,7 +106,7 @@ While this is iOS 13 only, you may use a backport of the same API in iOS 10: [Di
 ## Setup
 
 1. Create a model for sections and rows. They must be Equatable and Hashable.
-2. Instantiate the datasource. Unlike non-diffing data sources, the initializer will register itself as dataSource of the collectionView.
+2. Instantiate the data source. Unlike non-diffing data sources, the initializer will register itself as dataSource of the collectionView.
 3. Use the snapshot API to create the initial data and provide updates.
 
 See these examples:
