@@ -28,7 +28,7 @@ Note that the source and target view may belong to different applications. This 
 
 This is the hierarchy that enables drag and drop on a view:
 
-![UIInteraction](https://github.com/janodev/BoardSpike/raw/master/Wiki/UIInteraction.png)
+![UIInteraction](https://github.com/janodev/BoardSpike/raw/main/Wiki/UIInteraction.png)
 
 #### To make a view draggable
 
@@ -73,8 +73,8 @@ Features controlled by the drop delegate:
 * Show the progress of the data transfer.
 
 See how the delegates are structured:
-- UIDragInteractionDelegate: [diagram](https://github.com/janodev/BoardSpike/raw/master/Wiki/UIDragInteractionDelegate-expanded.png), [API](https://developer.apple.com/documentation/uikit/uidraginteractiondelegate). 
-- UIDropInteractionDelegate: [diagram](https://github.com/janodev/BoardSpike/raw/master/Wiki/UIDropInteractionDelegate-expanded.png), [API](https://developer.apple.com/documentation/uikit/uidropinteractiondelegate).
+- UIDragInteractionDelegate: [diagram](https://github.com/janodev/BoardSpike/raw/main/Wiki/UIDragInteractionDelegate-expanded.png), [API](https://developer.apple.com/documentation/uikit/uidraginteractiondelegate). 
+- UIDropInteractionDelegate: [diagram](https://github.com/janodev/BoardSpike/raw/main/Wiki/UIDropInteractionDelegate-expanded.png), [API](https://developer.apple.com/documentation/uikit/uidropinteractiondelegate).
 
 ## Data transfer
 
@@ -82,7 +82,7 @@ See how the delegates are structured:
 
 Drag and drop can only send objects that conform to NSItemProviderReading and NSItemProviderWriting. These protocols require serialization to/from `Data`. iOS provides a few objects conforming to these protocols: NSString, UIImage, NSURL, MKMapItem, and CNContact. 
 
-The [NSItemProvider*](https://github.com/janodev/BoardSpike/raw/master/Wiki/NSItemProviderReading.png) protocols have methods to
+The [NSItemProvider*](https://github.com/janodev/BoardSpike/raw/main/Wiki/NSItemProviderReading.png) protocols have methods to
 - Indicate an UTI. The UTI is a _text string used on software provided by Apple to uniquely identify a given class or type of item_. See [Apple](https://developer.apple.com/library/archive/documentation/FileManagement/Conceptual/understanding_utis/understand_utis_intro/understand_utis_intro.html), [Wikipedia](https://en.wikipedia.org/wiki/Uniform_Type_Identifier), for details.
 - Serialize the object to data.
 - Deserialize the object from data.
@@ -138,7 +138,7 @@ extension Task: NSItemProviderReading
 }
 ```
 
-Now (de)serialize using any method. Apple lists JSON, KeyArchiving, and XML in [Archives and Serialization](https://developer.apple.com/documentation/foundation/archives_and_serialization). See an [XML example](https://github.com/janodev/BoardSpike/blob/master/UI/BikiniUI/Sources/BikiniUI/ItemList/Model/Task.swift).
+Now (de)serialize using any method. Apple lists JSON, KeyArchiving, and XML in [Archives and Serialization](https://developer.apple.com/documentation/foundation/archives_and_serialization). See an [XML example](https://github.com/janodev/BoardSpike/blob/main/UI/BikiniUI/Sources/BikiniUI/ItemList/Model/Task.swift).
 
 ### Wrapping
 
@@ -157,15 +157,15 @@ provider.loadObject(ofClass: String.self) { string, error in
 }
 ```
 
-The code examples above must be placed in methods of the drag and drop delegates. The code depends on wether we are in a view, table, or collection. See these [table drag](https://github.com/janodev/BoardSpike/blob/master/UI/BikiniUI/Sources/BikiniUI/ItemList/TasklistDragDelegate.swift#L20) and [table drop](https://github.com/janodev/BoardSpike/blob/master/UI/BikiniUI/Sources/BikiniUI/ItemList/TasklistDropDelegate.swift#L27) delegates for a specific example.
+The code examples above must be placed in methods of the drag and drop delegates. The code depends on whether we are in a view, table, or collection. See these [table drag](https://github.com/janodev/BoardSpike/blob/main/UI/BikiniUI/Sources/BikiniUI/ItemList/TasklistDragDelegate.swift#L20) and [table drop](https://github.com/janodev/BoardSpike/blob/main/UI/BikiniUI/Sources/BikiniUI/ItemList/TasklistDropDelegate.swift#L27) delegates for a specific example.
 
 In both examples the object hierarchy looks something like this:
 
-![](https://github.com/janodev/BoardSpike/raw/master/Wiki/dd-writeobject.png)
+![](https://github.com/janodev/BoardSpike/raw/main/Wiki/dd-writeobject.png)
 
 ## UITableView API
 
-![UITableView](https://github.com/janodev/BoardSpike/raw/master/Wiki/Tableview-drag.png)
+![UITableView](https://github.com/janodev/BoardSpike/raw/main/Wiki/Tableview-drag.png)
 
 These delegates are similar but more simple than UIDragInteractionDelegate and UIDropInteractionDelegate.
 
