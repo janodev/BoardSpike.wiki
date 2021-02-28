@@ -1,4 +1,4 @@
-![Board navigation bar](https://github.com/janodev/BoardSpike/raw/master/Wiki/BoardNavigationBar.png)
+![Board navigation bar](https://github.com/janodev/BoardSpike/raw/main/Wiki/BoardNavigationBar.png)
 
 ### Usage
 
@@ -17,4 +17,4 @@ The Menu is the data model that defines the bar buttons. The instances that defi
 
 ### Full Class Diagram
 
-![Board navigation bar](https://github.com/janodev/BoardSpike/raw/master/Wiki/NavigationBar.png)
+![Board navigation bar](https://github.com/janodev/BoardSpike/raw/main/Wiki/NavigationBar.png)
