@@ -60,7 +60,7 @@ A message is originally sent to the Logger class, which will pass it to the hand
 
 ### UML
 
-![SwiftLog](https://github.com/janodev/BoardSpike/raw/master/Wiki/apple-swift-log.png)
+![SwiftLog](https://github.com/janodev/BoardSpike/raw/main/Wiki/apple-swift-log.png)
 
 ### References
 
