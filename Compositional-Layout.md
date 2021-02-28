@@ -1,8 +1,8 @@
-![New in iOS 13](https://github.com/janodev/BoardSpike/raw/master/Wiki/collections-ios13new.png)
+![New in iOS 13](https://github.com/janodev/BoardSpike/raw/main/Wiki/collections-ios13new.png)
 
 There are two big news for collection views in iOS 13:
 - Compositional layout. A novel declarative way of creating collection view layouts. Unlike custom layouts it is extremely simple. This was presented in session #215 [Advances in Collection View Layout](https://developer.apple.com/videos/play/wwdc2019/215/) –it’s a good idea to watch it.
-- [Diffable Datasources](https://github.com/j4n0/Bikini/wiki/Diffable-Datasource). A datasource that calculates the difference between two collections. This enables safe and concise updates, with smooth animations. 
+- [Diffable Datasources](https://github.com/janodev/BoardSpike/wiki/Diffable-Datasource). A datasource that calculates the difference between two collections. This enables safe and concise updates, with smooth animations. 
 
 **Content in this page**
   - [What is a Compositional Layout?](#what-is-a-compositional-layout)
@@ -35,7 +35,7 @@ The item, group, and section specify its own size in a declarative manner. There
 - fractional height: a one per cent fraction of its container. For instance, 0.2 means 20% of the height.
 - fractional width: same thing for width.
 
-![Collection Layout](https://github.com/janodev/BoardSpike/raw/master/Wiki/NSCollectionLayoutSize.png)
+![Collection Layout](https://github.com/janodev/BoardSpike/raw/main/Wiki/NSCollectionLayoutSize.png)
 
 ## Example Layouts
 
@@ -64,7 +64,7 @@ func createLayout() -> UICollectionViewLayout
 
 This is the result. Each row is a section, which contains a group, which contains an item. The item is represented by a cell, which in this case has a number and a chevron to imitate table rows.
 
-![Table Like Layout](https://github.com/janodev/BoardSpike/raw/master/Wiki/table-like-layout.png)
+![Table Like Layout](https://github.com/janodev/BoardSpike/raw/main/Wiki/table-like-layout.png)
 
 ### Grid
 
@@ -73,13 +73,13 @@ To see how flexible this is, let’s change a line in the previous example:
 ```swift
 let itemSize = NSCollectionLayoutSize(widthDimension:.fractionalWidth(0.2), heightDimension:.fractionalHeight(1.0))
 ```
-![Grid Like Layout](https://github.com/janodev/BoardSpike/raw/master/Wiki/grid-like-layout.png)
+![Grid Like Layout](https://github.com/janodev/BoardSpike/raw/main/Wiki/grid-like-layout.png)
 
 ### Mixed Sections
 
 A surprising thing about Compositional Layout is that everything is done on a block of similar size. Now we’ll see the implementation of a complex layout.
 
-![Mixed Sections Layout](https://github.com/janodev/BoardSpike/raw/master/Wiki/mixed-sections-layout.png)
+![Mixed Sections Layout](https://github.com/janodev/BoardSpike/raw/main/Wiki/mixed-sections-layout.png)
 
 The enum below represents three kinds of sections. Nothing special here.
 ```swift
@@ -160,7 +160,7 @@ This was the property that added scrolling on the previous example.
 section.orthogonalScrollingBehavior = .continuous
 ```
 
-![Table Like Layout](https://github.com/janodev/BoardSpike/raw/master/Wiki/UICollectionLayoutSectionOrthogonalScrollingBehavior.png)
+![Table Like Layout](https://github.com/janodev/BoardSpike/raw/main/Wiki/UICollectionLayoutSectionOrthogonalScrollingBehavior.png)
 
 | orthogonalScrollingBehavior | |
 |---|---|
@@ -205,7 +205,7 @@ The view you dequeue on the datasource.
 
 In compositional layout you can anchor content to an item or group.
 
-![NSCollectionLayoutSupplementaryItem](https://github.com/janodev/BoardSpike/raw/master/Wiki/NSCollectionLayoutSupplementaryItem.png)
+![NSCollectionLayoutSupplementaryItem](https://github.com/janodev/BoardSpike/raw/main/Wiki/NSCollectionLayoutSupplementaryItem.png)
 
 Let’s create a badge anchored to an item.
 
@@ -309,4 +309,4 @@ class SectionBackgroundDecorationView: UICollectionReusableView
 
 This reads better if you open it on a dedicated screen.
 
-![UICollectionView](https://github.com/janodev/BoardSpike/raw/master/Wiki/UICollectionView.png)
+![UICollectionView](https://github.com/janodev/BoardSpike/raw/main/Wiki/UICollectionView.png)
