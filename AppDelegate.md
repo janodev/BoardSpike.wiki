@@ -1,10 +1,10 @@
 This is the default template for SwiftUI projects.
 
-![Template Xcode](https://github.com/janodev/BoardSpike/raw/master/Wiki/AppDelegate-template.png)
+![Template Xcode](https://github.com/janodev/BoardSpike/raw/main/Wiki/AppDelegate-template.png)
 
 The UI of an iOS 13 application is known as _Scene_. Its lifecycle is managed by a SceneDelegate. 
 
-Before iOS 13, the AppDelegate was responsible of managing the lifecycle of the UI. However, iOS 13 let us have a single application with more than one UI, so it made sense to have a dedicated object per UI.
+Before iOS 13, the AppDelegate was responsible for managing the lifecycle of the UI. However, iOS 13 let us have a single application with more than one UI, so it made sense to have a dedicated object per UI.
 
 ### iOS 13 lifecycle
 
