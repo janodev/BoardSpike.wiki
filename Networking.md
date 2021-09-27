@@ -1,4 +1,4 @@
-A generic API Client explained in [iOS Networking](https://github.com/janodev/BoardSpike/Wiki/iOS%20Networking).
+A generic API Client explained in [iOS Networking](https://github.com/janodev/networking/wiki/iOS%20Networking).
 
 ![ApiClient](https://github.com/janodev/BoardSpike/raw/main/Wiki/apiclient.png)
 
